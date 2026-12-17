@@ -1,0 +1,11 @@
+pandas>=1.5
+matplotlib>=3.6
+requests[socks]>=2.28
+beautifulsoup4>=4.11
+icontract>=2.6
+graphviz>=0.20
+coverage>=7.0
+crosshair-tool>=0.0.70
+jupyter>=1.0
+nbconvert>=7.0
+nbformat>=5.9

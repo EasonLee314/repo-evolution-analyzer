@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+pyenv/
+build/
+dist/
+
+# Coverage & Test
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local caches / large cloned repos / legacy Word draft
+data/
+output/data/commits.csv
+output/data/file_changes.csv
+output/data/issues.json
+docs/*.docx
+
+# LaTeX build artifacts
+docs/*.aux
+docs/*.log
+docs/*.out
+docs/*.toc
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
