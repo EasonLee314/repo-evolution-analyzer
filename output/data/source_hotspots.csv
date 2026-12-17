@@ -1,0 +1,16 @@
+﻿module,commits,fix_commits,churn,fix_ratio
+models,735,165,13609,0.224
+(root),557,95,12458,0.171
+sessions,346,83,6240,0.24
+utils,290,62,6567,0.214
+adapters,170,34,3540,0.2
+auth,123,34,2766,0.276
+api,143,25,1695,0.175
+core,132,18,3793,0.136
+__init__,192,17,1779,0.089
+cookies,83,13,2728,0.157
+exceptions,55,12,598,0.218
+status_codes,36,10,644,0.278
+compat,48,9,605,0.188
+structures,43,8,2222,0.186
+hooks,33,5,685,0.152

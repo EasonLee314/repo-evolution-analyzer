@@ -15,18 +15,12 @@ htmlcov/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local caches / large cloned repos / legacy Word draft
-data/
+# Local caches / large cloned repos / private course reports
+/data/
 output/data/commits.csv
 output/data/file_changes.csv
 output/data/issues.json
-docs/*.docx
-
-# LaTeX build artifacts
-docs/*.aux
-docs/*.log
-docs/*.out
-docs/*.toc
+docs/
 
 # OS / Editor
 .DS_Store

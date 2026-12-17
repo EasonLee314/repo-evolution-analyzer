@@ -30,10 +30,6 @@ repo-evolution-analyzer/
 ├── notebooks/
 │   └── analysis.ipynb    # 已执行并保留结果的交互式分析 Notebook
 ├── output/               # psf/requests 实证结果（汇总 JSON、CSV 与 11 张图）
-├── docs/
-│   ├── report.tex                   # XeLaTeX 课程大作业论文源码（含 TikZ 矢量架构图）
-│   ├── 开源软件基础大作业报告.pdf      # XeLaTeX 编译产出的正式 PDF 报告
-│   └── report.md                    # Markdown 版本源文档
 ├── pyproject.toml
 ├── requirements.txt
 └── README.md
